@@ -19,7 +19,7 @@ def dictionary(uniq, lista):
         dic[item] = lista.count(item)
     desc = {
     k: v
-    for k, v in sorted(dic.items(), key=lambda item: item[1], reverse=False)
+    for k, v in sorted(dic.items(), key=lambda item: item[1])
 }
     return desc
 
